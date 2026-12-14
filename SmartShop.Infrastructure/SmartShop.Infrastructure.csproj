@@ -14,7 +14,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="11.0.1" />
     <PackageReference Include="Stripe.net" Version="47.4.0" />
     <!-- Used directly by JwtService. Pinned to the same Microsoft.IdentityModel
          version that Microsoft.AspNetCore.Authentication.JwtBearer 10 depends on. -->
